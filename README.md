@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Hypertrophy-app/.github/main/assets/wordmark.png" alt="Hypertrophy" width="420" />
+<img src="https://raw.githubusercontent.com/Hypertrophy-app/.github/main/assets/wordmark.png"/>
 
 **Offline-first strength training for Android.**
 
