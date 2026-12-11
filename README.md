@@ -4,7 +4,7 @@
 
 **Offline-first strength training for Android.**
 
-<sub>[hypertrophy.app](https://hypertrophy.app) &nbsp;&middot;&nbsp; [Issues](https://github.com/Hypertrophy-app/hypertrophy-android/issues) &nbsp;&middot;&nbsp; [Releases](https://github.com/Hypertrophy-app/hypertrophy-android/releases)</sub>
+<sub>[hypertrophy-app.pages.dev](https://hypertrophy-app.pages.dev) &nbsp;&middot;&nbsp; [Issues](https://github.com/Hypertrophy-app/hypertrophy-android/issues) &nbsp;&middot;&nbsp; [Releases](https://github.com/Hypertrophy-app/hypertrophy-android/releases)</sub>
 
 </div>
 
@@ -29,7 +29,7 @@ play-store/assets/  Icon and feature graphic
 - The wordmark is drawn for dark surfaces. The word "Hyper" is white and
   disappears on light backgrounds, so use the icon or a dark tile instead.
 - Every asset here is produced from the same tokens and fonts the app ships:
-  Obsidian Forge, Space Grotesk, Plus Jakarta Sans, JetBrains Mono.
+  Obsidian Forge and Hanken Grotesk.
 - Source of truth for colour and type is
   [`AGENTS.md`](https://github.com/Hypertrophy-app/hypertrophy-android/blob/main/AGENTS.md)
   and the version catalog. If they diverge, the app wins and this repo is

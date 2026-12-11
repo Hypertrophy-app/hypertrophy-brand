@@ -26,8 +26,7 @@ raises them.
 
 - [ ] **Privacy policy review and canonical URL.** The draft is live at
   `https://hypertrophy-app.pages.dev/privacy/`. It needs a legal read, the
-  draft notice removed, and the `hypertrophy.app` custom domain attached before
-  submission.
+  draft notice removed, and a stable custom domain attached before submission.
 - [ ] **Account deletion.** The Worker exposes no delete-account endpoint, and
   the client has no deletion flow. Play requires both an in-app path and a web
   URL for any app that creates accounts. This is a product change in

@@ -24,7 +24,7 @@ On light surfaces use the app icon, or place the wordmark inside a dark tile.
 There is no light-ground wordmark, and one should not be improvised by
 inverting the white.
 
-The icon is the letter H in Space Grotesk Bold, filled with the brand gradient,
+The icon is the letter H in Hanken Grotesk Bold, filled with the brand gradient,
 on an Obsidian Forge square. It is legible at 48 px, which is the only size
 that matters for a launcher.
 
@@ -66,19 +66,22 @@ wordmark, the icon, and the ember ring timer. It is not a background wash.
 
 ## Typography
 
-All three families are bundled in the app under the SIL Open Font License.
+Hanken Grotesk is the only family, bundled in the app under the SIL Open Font
+License.
 
-| Family | Role |
+| Weight | Role |
 | --- | --- |
-| Space Grotesk | Screen headers, workout titles, streak counters, wordmark |
-| Plus Jakarta Sans | Body copy, instructions, chat, buttons |
-| JetBrains Mono | Rep counters, rest timers, weights, tempo ratios, tabular figures |
+| ExtraBold | Display and hero headlines |
+| Bold | Screen headers, workout titles, wordmark |
+| SemiBold | Tracked labels, buttons, streak counters |
+| Regular and Medium | Body copy, instructions, chat |
 
-Weights in use: Space Grotesk Bold, SemiBold, Medium. Plus Jakarta Sans
-Regular, Medium, SemiBold. JetBrains Mono Medium, Bold.
+Rep counters, rest timers, weights, and tempo ratios stay in the same family and
+use tabular numerals (`fontFeatureSettings = "tnum"` on Android,
+`font-variant-numeric: tabular-nums` on web). Do not add a second typeface.
 
-Do not set numerals in a proportional font anywhere a number changes at
-runtime. Rep counters that jitter are the fastest way to look amateur.
+Any number that changes at runtime uses tabular numerals. Rep counters that
+jitter are the fastest way to look amateur.
 
 ## Voice
 
