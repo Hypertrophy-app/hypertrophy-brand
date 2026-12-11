@@ -27,6 +27,6 @@ Suggested set of six:
 
 ## Regenerating the icon
 
-The icon is the letter H in Hanken Grotesk Bold, filled with the crimson to
-ember gradient, centred on `#0D0D0F`. If it needs to change, change it in the
-design tool and export at 512 x 512; do not hand-edit the PNG.
+The icon is the letter H in Hanken Grotesk Bold, filled with the Heat to Ember
+gradient, centred on `#080808`. Re-export it from the design source with those
+values; do not hand-edit the PNG.

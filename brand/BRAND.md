@@ -10,15 +10,18 @@ One line: **Strength training that works without a signal.**
 
 ## Logo
 
-`wordmark.png` is the primary mark: "Hyper" in white, "trophy" in a crimson to
-ember gradient. It is built for dark ground.
+`wordmark.png` is the primary mark: "Hyper" in white, "trophy" in a Heat to
+Ember gradient. It is built for dark ground.
 
 | Rule | Value |
 | --- | --- |
 | Minimum width | 160 px |
 | Clear space | Half the cap height on every side |
-| Backgrounds | Obsidian Forge `#0D0D0F` or any surface at least as dark as `#18181C` |
+| Backgrounds | Obsidian Forge `#080808` or any surface at least as dark as `#141414` |
 | Never | Recolour, outline, add shadow, stretch, or place on white |
+
+The checked-in wordmark predates the current token values; re-export it from the
+design source when the asset is next touched.
 
 On light surfaces use the app icon, or place the wordmark inside a dark tile.
 There is no light-ground wordmark, and one should not be improvised by
@@ -36,49 +39,57 @@ Tokens are the Phoenix UI palette. Do not introduce colours outside this table.
 
 | Token | Hex |
 | --- | --- |
-| Canvas | `#0D0D0F` |
-| Surface | `#18181C` |
-| Elevated | `#222228` |
-| Text primary | `#F5F5F7` |
-| Text secondary | `#9E9EA8` |
+| Canvas | `#080808` |
+| Surface | `#141414` |
+| Elevated | `#1D1D1D` |
+| Border | `#2A2927` |
+| Text primary | `#F5F2ED` |
+| Text secondary | `#8C898C` |
 
 ### Light theme, Daylight Ash
 
 | Token | Hex |
 | --- | --- |
-| Canvas | `#F8F7F4` |
+| Canvas | `#F7F5F2` |
 | Surface | `#FFFFFF` |
-| Elevated | `#EFECE6` |
-| Text primary | `#111114` |
-| Text secondary | `#5C5C66` |
+| Elevated | `#EFEBE4` |
+| Border | `#DED8CE` |
+| Text primary | `#0E0E10` |
+| Text secondary | `#5C5A55` |
 
 ### Brand and semantic
 
 | Token | Hex | Use |
 | --- | --- | --- |
-| Crimson primary | `#D91E36` | Primary action, brand gradient start |
-| Ember orange | `#FF6B1A` | Brand gradient end, streaks |
-| Solar gold | `#FFB800` | Personal records, trophies |
-| Form error crimson | `#FF2A4B` | Form faults, destructive actions |
+| Ember | `#FF6A2B` | Primary action and active state |
+| Heat | `#F04438` | Intensity, error, overload |
+| Flare | `#FFC247` | Peak state and highlights |
 
-The gradient runs left to right, crimson to ember. It is reserved for the
+Ember and Heat are the only action colours. There is no crimson or gold brand
+accent.
+
+Light-theme action colours are contrast-adjusted: Heat `#C72E24`, text Ember
+`#A34200`, text Flare `#8A5A00`. The brand values above remain the source.
+
+The brand gradient runs Heat to Ember, left to right. It is reserved for the
 wordmark, the icon, and the ember ring timer. It is not a background wash.
 
 ## Typography
 
 Hanken Grotesk is the only family, bundled in the app under the SIL Open Font
-License.
+License. All five weights ship: Regular, Medium, SemiBold, Bold, ExtraBold.
 
 | Weight | Role |
 | --- | --- |
-| ExtraBold | Display and hero headlines |
-| Bold | Screen headers, workout titles, wordmark |
-| SemiBold | Tracked labels, buttons, streak counters |
-| Regular and Medium | Body copy, instructions, chat |
+| ExtraBold | Display |
+| Bold | Titles and the wordmark |
+| SemiBold | Tracked labels and controls |
+| Regular | Body |
 
-Rep counters, rest timers, weights, and tempo ratios stay in the same family and
-use tabular numerals (`fontFeatureSettings = "tnum"` on Android,
-`font-variant-numeric: tabular-nums` on web). Do not add a second typeface.
+Live rep counters, rest countdown timers, weights, and tempo ratios use
+`PhoenixMonoTextStyle`: Hanken Grotesk Bold with
+`fontFeatureSettings = "tnum"`. On web the equivalent is
+`font-variant-numeric: tabular-nums`. Do not add a second typeface.
 
 Any number that changes at runtime uses tabular numerals. Rep counters that
 jitter are the fastest way to look amateur.
