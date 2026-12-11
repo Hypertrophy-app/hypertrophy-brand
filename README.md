@@ -8,6 +8,8 @@
 
 </div>
 
+---
+
 # HYPERTROPHY brand
 
 The identity for Hypertrophy, kept out of the product repository so the app
