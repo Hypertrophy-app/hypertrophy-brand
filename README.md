@@ -34,3 +34,8 @@ play-store/assets/  Icon and feature graphic
   [`AGENTS.md`](https://github.com/Hypertrophy-app/hypertrophy-android/blob/main/AGENTS.md)
   and the version catalog. If they diverge, the app wins and this repo is
   corrected.
+
+---
+
+<img src="https://raw.githubusercontent.com/Hypertrophy-app/.github/refs/heads/main/assets/ascii-art-text.png"/>
+
